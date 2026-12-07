@@ -167,8 +167,9 @@
   );
 
  // Clear the old selected files after a successful merge
-  document.getElementById("fileInput").value = "";
-  document.getElementById("fileList").innerHTML = "";
+ files.length = 0;
+ document.getElementById("fileInput").value = "";
+ renderFiles();
 
   setStatus("Merge complete. You can select new PDF files.");
 }else if(activeTool==="jpgpdf"){
